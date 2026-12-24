@@ -1,15 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@100..900&display=swap');
+
 :root {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1400px;
     line-height: 1.5;
-    font-weight: 400;
     font-synthesis: none;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     -webkit-text-size-adjust: 100%;
-    margin: 0 auto;
-    width: 100%;
-    max-width: 1400px;
-    font-family: sans-serif;
+    font-family: "Grenze Gotisch", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
 }
 
 * {
@@ -23,9 +28,20 @@ body {
     flex-direction: column;
     min-width: 320px;
     min-height: 100vh;
-    background-color: #151515;
     color: #fbfbfb;
-    font-size: 18px;
+    background-color: #151515;
+    background: radial-gradient(circle, #000000 40%, transparent 41%),radial-gradient(circle at bottom left, #000000 20%, transparent 21%),radial-gradient(circle at bottom right, #000000 20%, transparent 21%),radial-gradient(circle at top left, #000000 20%, transparent 21%),radial-gradient(circle at top right, #000000 20%, transparent 21%);
+    background-size: 1em 1em;
+    background-color: #0a0a0a;
+    opacity: 1;
+}
+
+@media (min-width: 480px) {
+
+    body {
+        place-items: center;
+        text-align: center;
+    }
 }
 
 h1 {
@@ -69,6 +85,7 @@ ul {
 p {
     margin: 10px 0;
     line-height: 1.5;
+    margin-bottom: 0;
 }
 
 strong {
@@ -80,4 +97,5 @@ img {
     width: 300px;
     height: 300px;
     margin: 20px 0;
+    border-radius: 8px;
 }
